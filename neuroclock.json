@@ -1,6 +1,6 @@
 {
- "version": "0.10.86",
- "notes": "Событийный USB-обмен с NeuroPortal: чтение и запись по готовности порта",
+ "version": "0.10.90",
+ "notes": "HEATER: пламя сразу переходит в разлёт искр",
  "url": "https://raw.githubusercontent.com/Sanata79/Heateros/refs/heads/main/neuroclock.tar.gz",
- "sha256": "c49c06c1425eb9e191cc61c6d92d7be3d9231b9aed0456778e4c388956c93235"
+ "sha256": "d0c6efc62c7c0f4092937ece334150677066e023138bcf4fce75e9627560b523"
 }
