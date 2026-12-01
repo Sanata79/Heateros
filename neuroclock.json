@@ -1,6 +1,6 @@
 {
- "version": "0.10.82",
- "notes": "Pi 4: сканирование Nearby без sudo и сообщение об отказе NetworkManager",
+ "version": "0.10.86",
+ "notes": "Событийный USB-обмен с NeuroPortal: чтение и запись по готовности порта",
  "url": "https://raw.githubusercontent.com/Sanata79/Heateros/refs/heads/main/neuroclock.tar.gz",
- "sha256": "fdad795a1fcc7fff02ae7c35d26a4381eb05532a372ab8f6e06ccfd21ed6c34a"
+ "sha256": "c49c06c1425eb9e191cc61c6d92d7be3d9231b9aed0456778e4c388956c93235"
 }
