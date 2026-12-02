@@ -1,6 +1,6 @@
 {
- "version": "0.10.90",
- "notes": "HEATER: пламя сразу переходит в разлёт искр",
+ "version": "0.10.93",
+ "notes": "Pi 4: журнал вкл/выкл; обновление не трогает систему Pi 4",
  "url": "https://raw.githubusercontent.com/Sanata79/Heateros/refs/heads/main/neuroclock.tar.gz",
- "sha256": "d0c6efc62c7c0f4092937ece334150677066e023138bcf4fce75e9627560b523"
+ "sha256": "58011be8bd446f6004e33290f135642fc0daf2db0a9eae495c5cd2f8e850e8fd"
 }
