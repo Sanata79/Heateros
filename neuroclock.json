@@ -1,6 +1,6 @@
 {
- "version": "0.10.94",
- "notes": "Убран код Pi Zero: GPIO-матрица, nc_system, развилки",
+ "version": "0.10.95",
+ "notes": "Вечер: смена цифр барабаном; в 23:00 часы нехотя рассыпаются, горку сдувает ветер; спокойная вечерняя стая; яркость для Day/Evening/Mirror (SAVE в Portal board)",
  "url": "https://raw.githubusercontent.com/Sanata79/Heateros/refs/heads/main/neuroclock.tar.gz",
- "sha256": "b4e58a64a03f56ca9544290f3abc93218c0cba40c0503de658faca1174ad7861"
+ "sha256": "ab0604391359b2be7108ee7953b955e80ea323ca95b5fcc8d4002c9040a73edc"
 }
