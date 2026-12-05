@@ -1,6 +1,6 @@
 {
- "version": "0.10.95",
- "notes": "Вечер: смена цифр барабаном; в 23:00 часы нехотя рассыпаются, горку сдувает ветер; спокойная вечерняя стая; яркость для Day/Evening/Mirror (SAVE в Portal board)",
+ "version": "0.10.101",
+ "notes": "SYSTEM: Ethernet — подпись циан рисуют сигналы слева, нейросеть рисует красный барабан, замер до 1Gbit; RAM — видна сетка ячеек",
  "url": "https://raw.githubusercontent.com/Sanata79/Heateros/refs/heads/main/neuroclock.tar.gz",
- "sha256": "ab0604391359b2be7108ee7953b955e80ea323ca95b5fcc8d4002c9040a73edc"
+ "sha256": "2e36c4dd32e43b6ead1b15cf67a46ac552e3a8be3cfecfb7705d08af08cc5a6b"
 }
