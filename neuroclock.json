@@ -1,6 +1,6 @@
 {
- "version": "0.10.101",
- "notes": "SYSTEM: Ethernet — подпись циан рисуют сигналы слева, нейросеть рисует красный барабан, замер до 1Gbit; RAM — видна сетка ячеек",
+ "version": "0.10.108",
+ "notes": "SYSTEM, сутки: кривая — только когда в памяти все 48 получасов; до того сеть из пустоты собирает нули и барабан крутит мин–макс.",
  "url": "https://raw.githubusercontent.com/Sanata79/Heateros/refs/heads/main/neuroclock.tar.gz",
- "sha256": "2e36c4dd32e43b6ead1b15cf67a46ac552e3a8be3cfecfb7705d08af08cc5a6b"
+ "sha256": "2685ede5a6d09bbb83a02d30439555219eade5a390a7cba7c5ecfd6c39a2b970"
 }
