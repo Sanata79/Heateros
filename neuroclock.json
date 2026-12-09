@@ -1,6 +1,6 @@
 {
- "version": "0.10.108",
- "notes": "SYSTEM, сутки: кривая — только когда в памяти все 48 получасов; до того сеть из пустоты собирает нули и барабан крутит мин–макс.",
+ "version": "0.10.114",
+ "notes": "«Мой город»: Сферу снова собирает нейросеть — из нейронов стаи, без комка-предвестника",
  "url": "https://raw.githubusercontent.com/Sanata79/Heateros/refs/heads/main/neuroclock.tar.gz",
- "sha256": "2685ede5a6d09bbb83a02d30439555219eade5a390a7cba7c5ecfd6c39a2b970"
+ "sha256": "dbb7fa08c361c39f228fdaf8a6890b4130233ae1eae913c7446c24bb03ae8a1c"
 }
