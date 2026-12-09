@@ -1,6 +1,6 @@
 {
- "version": "0.10.116",
- "notes": "UPTIME: река — идущий процесс с первого кадра; барабан без паузы, с хода в итог; пульс раз в секунду, искры из реки в цифры; на уходе цифры растворяются в реке",
+ "version": "0.10.117",
+ "notes": "UPTIME: цифры барабана вылетают дугой из реки (голубые краснеют на лету), без нейросети",
  "url": "https://raw.githubusercontent.com/Sanata79/Heateros/refs/heads/main/neuroclock.tar.gz",
- "sha256": "119b6c23113e83ae97ca368f5248a4b43e6bdad2a0e77642e9450e8f9ae8c550"
+ "sha256": "4364eae4bb33194f5a57e3f9467f2d704cae540ea7c67bdeeae0405cc462eabd"
 }
